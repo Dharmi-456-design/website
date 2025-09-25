@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+    }
+
+   z
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .search input {
+      width: 100%;
+      max-width: 400px;
+      padding: 10px;
+      align-items:flex-end;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+    }
+
+    .banner {
+      background: #0049b7;
+      color: white;
+      
+      padding: 300px 10px;
+      background-image: url("30d018e4-4839-4210-843f-9be84f55a73d_HeaderMHNew20 (1).avif"); 
+      background-size: cover;
+    }
+
+    .banner h1 {
+      margin: 0;
+      font-size:60px;
+    }
+
+    .banner p {
+      margin: 5px 0;
+      font-size: 50px;
+    }
+
+   
+    .categories {
+      display: flex;
+      overflow-x: auto;
+      padding: 15px;
+      background: #fff;
+    }
+
+    .category {
+      flex: 0 0 auto;
+      margin:0 10px;
+         padding: 10px;
+      text-align:end;
+      border-radius: 10px;
+      background: #fff;
+      font-size: 14px;
+      min-width: 120px;
+      height: 70px;
+      
+    }
+
+    .category img {
+      width: 70px;
+      height: 80px;
+      margin-bottom: 8px;
+      margin-top:8px;
+      gap: 50px;
+      
+    }
+
+    
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .product {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      max-width: 100%;
+      height: 120px;
+      
+    }
+
+    .product h3 {
+      font-size: 14px;
+      margin: 10px 0 5px;
+    }
+
+    .price {
+      color: #e63946;
+      font-weight: bold;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      font-size: 12px;
+      color: gray;
+      margin-left: 5px;
+    }
+
+    .discount {
+      background: #28a745;
+      color: #fff;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="infront">Add Your Location:</div>
+    
+      
+    </div>
+    <div class="search">
+      <input type="text" placeholder="Search for products...">
+    </div>
+  </div>
+
+  
+  <div class="banner">
+    
+  </div>
+
+ 
+  <div class="categories">
+    <div class="category"><img src="a03e3e9c-e8e3-49a1-8c1a-cc8070b54646_Freshcorner.avif">Fresh</div>
+    <div class="category"><img src="46993b49-52ab-4b68-aa11-3726b0acf486_Indulgencecorner.avif">Indulgence</div>
+    <div class="category"><img src="d4b9e261-1b04-44bb-8dac-d14a6a47884e_Mobileselectronics.avif">Electronics</div>
+    <div class="category"><img src="e1831153-c99d-47ab-8cc0-6a6a671b18cb_c3new20.avif">Beauty</div>
+    <div class="category"><img src="dd2a3c81-bee0-47f1-8c01-75c84fde8258_Toyscollection.avif">Toys</div>
+    <div class="category"><img src="2a7dc59d-a232-422f-9b53-943ca2d72a21_d65afeae475e4bb5bd4f1f8da9d60503Homekitchen.avif">Home Kitchen</div>
+    <div class="category"><img src="4db19be1-1879-405a-a371-ff5f0a80bf57_Healthwellness.avif">Health</div>
+
+  </div>
+
+ 
+  <div class="products">
+    <div class="product">
+      <img src="coke.png" alt="Coca Cola">
+      <h3>Coca Cola Zero</h3>
+      <div><span class="price">₹34</span>
+        <span class="old-price">₹40</span></div>
+      <div class="discount">15% OFF</div>
+    </div>
+
+    <div class="product">
+      <img src="boat.png" alt="Bluetooth Speaker">
+      <h3>boAt Stone 110</h3>
+      <div><span class="price">₹599</span>
+        <span class="old-price">₹2499</span></div>
+      <div class="discount">75% OFF</div>
+    </div>
+
+    <div class="product">
+      <img src="redbull.png" alt="Red Bull">
+      <h3>Red Bull Energy Drink</h3>
+      <div><span class="price">₹432</span>
+        <span class="old-price">₹480</span></div>
+      <div class="discount">10% OFF</div>
+    </div>
+
+    <div class="product">
+      <img src="canin maxi.png" alt="Red Bull">
+      <h3> Growth for child</h3>
+      <div><span class="price">₹567</span>
+        <span class="old-price">₹600</span></div>
+      <div class="discount">10% OFF</div>
+    </div>
+    <div class="product">
+      <img src="resuable.png" alt="">
+      <h3>Red Bull Energy Drink</h3>
+      <div><span class="price">₹4999</span>
+        <span class="old-price">₹6299</span></div>
+      <div class="discount">22% OFF</div>
+    </div>
+
+    
+    <div class="product">
+      <img src="1abd8cd0-d5b0-434f-9f85-5b59b1f9fbe9_53UAG2RD0A.avif" alt="Earbuds">
+      <h3>Long Play Clear Sound</h3>
+      <div><span class="price">₹399</span>
+        <span class="old-price">₹4999</span></div>
+      <div class="discount">92%OFF</div>
+    </div>
+    
+      <div class="product">
+      <img src="f5806b27-a185-462e-a4cf-42ba259c61df_298687.avif" alt="Oppo k13X">
+      <h3>Exclusive EMI  No-Cost EMI Offer</h3>
+      <div><span class="price">₹11999</span><span class="old-price">₹16999</span></div>
+   
+      <div class="discount">29% OFF</div>
+    </div>
+    
+      <div class="product">
+      <img src="ed244a1c-2177-4c16-a1c0-3ec5764d2c13_343913_1.avif" alt="EVM instick">
+      <h3>3-day Replacement</h3>
+      <div><span class="price">₹389</span>
+        <span class="old-price">₹1999</span></div>
+      <div class="discount">80%OFF</div>
+    </div>
+    
+    <div class="product">
+      <img src="ec95e696-aec2-4f29-96e7-65e526d0cbf2_212294_1.avif" alt="Nutripo Nutri Blender">
+      <h3>3-day Replacement</h3>
+      <div><span class="price">₹1398</span>
+        <span class="old-price">₹5000</span></div>
+      <div class="discount">72%OFF</div>
+    </div>
+    
+    <div class="product">
+      <img src="a5130d79-4067-450c-bb81-7f29d6424025_19639_1.avif" alt="Philips Compact Hair dryer">
+      <h3>2-Flexible Heat Setting </h3>
+      <div><span class="price">₹649</span>
+        <span class="old-price">₹1095</span></div>
+      <div class="discount">40%OFF</div>
+    </div>
+    
+  
+
+  </div>
+
+</body>
+</html>
